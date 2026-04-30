@@ -8,6 +8,9 @@ AWS_ACCESS_KEY_ID = "FAKEIOSFODNN7EXAMPLE"
 DATABASE_PASSWORD = "super_secret_db_password_123!"
 STRIPE_API_KEY = "sk_test_fake_1234567890abcdef12345678"
 
+
+
+
 # ==========================================
 # 2. ARQUITECTURA: Herencia Profunda
 # ==========================================
